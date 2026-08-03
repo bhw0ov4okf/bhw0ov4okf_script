@@ -1,0 +1,3 @@
+{
+  "postStartCommand": "chmod +x /workspaces/bhw0ov4okf_script/deploy.sh && bash /workspaces/bhw0ov4okf_script/deploy.sh"
+}
